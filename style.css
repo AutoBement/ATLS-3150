@@ -45,7 +45,7 @@ header {
 }
 
 .eyebrow {
-    color: #7184a5;
+    color: #4e6997;
     font-size: 0.8rem;
     font-weight: bold;
     letter-spacing: 2px;
@@ -61,14 +61,14 @@ h1 {
 header h2 {
     font-size: 1.3rem;
     font-weight: normal;
-    color: #62718d;
+    color: #556584;
     margin-top: 5px;
 }
 
 .header-description {
     max-width: 550px;
     margin: 20px auto 0;
-    color: #62718d;
+    color: #556584;
 }
 
 /* Main */
@@ -93,7 +93,7 @@ h3 {
 }
 
 .section-intro {
-    color: #71809a;
+    color: #5a6d8f;
     margin-bottom: 20px;
 }
 
@@ -142,7 +142,7 @@ h3 {
 }
 
 .assignment-number {
-    color: #7184a5;
+    color: #536990;
     font-weight: bold;
     font-size: 0.9rem;
 }
@@ -184,7 +184,7 @@ a:focus-visible {
 footer {
     text-align: center;
     padding: 25px 10px;
-    color: #71809a;
+    color: #354768;
     font-size: 0.9rem;
 }
 
