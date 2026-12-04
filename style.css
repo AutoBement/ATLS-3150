@@ -1,20 +1,112 @@
+* {
+    box-sizing: border-box;
+}
+
+/*Screen Reader*/ 
+.sr-only {
+    border: 0;
+    clip: rect(0, 0, 0, 0);
+    height: 1px;
+    margin: -1px;
+    overflow: hidden;
+    padding: 0;
+    position: absolute;
+    white-space: nowrap;
+    width: 1px;
+
+}
+
 body {
     font-family: "Franklin Gothic Medium", Arial, sans-serif;
     background-color: #f0f5ff;
     color: #2d3852;
-    line-height: 1.6;
+    line-height: 1.7;
     margin: 0;
-    padding: 20px;
+    padding: 30px 20px;
 }
 
-        /* Skip navigation link */
+/* Main page layout */
+
+header,
+main,
+footer {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+/* Header*/
+
+header {
+    text-align: center;
+    padding: 45px 30px;
+    margin-bottom: 30px;
+    background-color: #ffffff;
+    border-radius: 12px;
+}
+
+.eyebrow {
+    color: #7184a5;
+    font-size: 0.8rem;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+h1 {
+    font-size: 2.8rem;
+    margin: 0;
+    color: #2d3852;
+}
+
+header h2 {
+    font-size: 1.3rem;
+    font-weight: normal;
+    color: #62718d;
+    margin-top: 5px;
+}
+
+.header-description {
+    max-width: 550px;
+    margin: 20px auto 0;
+    color: #62718d;
+}
+
+/* Main */
+
+main {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+section {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+}
+
+h3 {
+    font-size: 1.6rem;
+    margin-top: 0;
+    margin-bottom: 10px;
+    color: #2d3852;
+}
+
+.section-intro {
+    color: #71809a;
+    margin-bottom: 20px;
+}
+
+/* Skip Nav */
+
 .skip-link {
     position: absolute;
     top: -100px;
     left: 10px;
     background-color: #2d3852;
     color: white;
-    padding: 10px;
+    padding: 10px 15px;
+    border-radius: 5px;
     z-index: 100;
 }
 
@@ -22,64 +114,102 @@ body {
     top: 10px;
 }
 
-        /* Main page layout using Flexbox */
-header,
-main,
-footer {
-    max-width: 900px;
-    margin: 0 auto;
-}
+/* Assignments*/
 
-header {
-    text-align: center;
-}
-
-nav ul {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 15px;
+.assignment-list {
     list-style: none;
     padding: 0;
-}
-
-nav a {
-    display: inline-block;
-    padding: 8px;
-}
-
-        /* Visible keyboard focus */
-a:focus {
-    outline: 3px solid #2d3852;
-    outline-offset: 3px;
-}
-
-        /* About-me section layout */
-.about-container {
+    margin: 0;
     display: flex;
-    align-items: flex-start;
-    gap: 20px;
+    flex-direction: column;
+    gap: 12px;
 }
 
-.about-container img {
-    max-width: 200px;
-    width: 100%;
-    height: auto;
-    border-radius: 10px;
+.assignment-list a {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 15px;
+    background-color: #f0f5ff;
+    border-radius: 8px;
+    color: #2d3852;
+    text-decoration: none;
+    transition: background-color 0.2s ease;
 }
 
-/* Responsive layout for smaller screens */
+.assignment-list a:hover {
+    background-color: #dfe9fa;
+}
+
+.assignment-number {
+    color: #7184a5;
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+/*About me*/
+
+.about-section p {
+    color: #52617b;
+}
+
+.profile-image {
+    display: block;
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 25px;
+    margin: 20px 0;
+    border: 4px solid #e1eafa;
+}
+
+.hobbies-list {
+    padding-left: 25px;
+    color: #52617b;
+}
+
+.hobbies-list li {
+    padding: 3px 0;
+}
+
+/* Keyboard Access*/
+
+a:focus-visible {
+    outline: 3px solid #2d3852;
+    outline-offset: 4px;
+}
+
+/*  Footer */
+
+footer {
+    text-align: center;
+    padding: 25px 10px;
+    color: #71809a;
+    font-size: 0.9rem;
+}
+
+/* Responsive */
+
 @media (max-width: 600px) {
+
     body {
         padding: 15px;
     }
 
-    .about-container {
-        flex-direction: column;
-        align-items: center;
+    header {
+        padding: 35px 20px;
     }
 
-    nav ul {
-        flex-direction: column;
-        gap: 5px;
+    h1 {
+        font-size: 2.2rem;
     }
+
+    section {
+        padding: 22px;
+    }
+
+    .assignment-list a {
+        align-items: flex-start;
+    }
+
 }

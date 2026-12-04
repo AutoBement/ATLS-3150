@@ -1,0 +1,549 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How to Apply Universal Design | Universal Web</title>
+    <link rel="stylesheet" href="final.css">
+</head>
+
+<body>
+
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                UNIVERSAL<span>WEB</span>
+            </a>
+
+            <nav aria-label="Main navigation">
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="what.html">What</a></li>
+                    <li><a href="why.html">Why</a></li>
+                    <li><a href="how.html" aria-current="page">How</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content">
+
+        <!-- Page introduction -->
+        <section class="hero">
+            <div class="container hero-content">
+                <p class="eyebrow">03 / HOW</p>
+
+                <h1>How can we design for everyone?</h1>
+
+                <p class="hero-text">
+                    Universal Design becomes meaningful when we put it
+                    into practice. Explore simple development techniques
+                    that make websites more accessible and easier to use.
+                </p>
+
+                <a href="#techniques" class="button">
+                    Explore practical techniques
+                </a>
+            </div>
+        </section>
+
+        <!-- Introduction -->
+        <section class="section" id="techniques">
+            <div class="container intro-grid">
+
+                <div>
+                    <p class="eyebrow">PUTTING DESIGN INTO PRACTICE</p>
+                    <h2>Accessibility starts with thoughtful decisions.</h2>
+                </div>
+
+                <div class="intro-text">
+                    <p>
+                        Creating an accessible website does not require
+                        completely different technology. It requires
+                        thoughtful decisions about structure, content,
+                        navigation, color, and interaction.
+                    </p>
+
+                    <p>
+                        HTML provides meaning and structure, CSS controls
+                        presentation, and JavaScript can support interaction.
+                        All three should be used with accessibility in mind.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Semantic HTML -->
+        <section class="section pages-section">
+            <div class="container">
+
+                <div class="section-heading">
+                    <p class="eyebrow">01 / HTML STRUCTURE</p>
+                    <h2>Use semantic HTML.</h2>
+
+                    <p>
+                        Semantic HTML uses elements that describe the
+                        purpose of content. This helps browsers, search
+                        engines, and assistive technologies understand
+                        the structure of a webpage.
+                    </p>
+                </div>
+
+                <article class="page-card">
+                    <h3>Example: A meaningful page structure</h3>
+
+                    <p>
+                        Use elements such as header, nav, main, section,
+                        and footer instead of using generic containers
+                        for everything.
+                    </p>
+
+                    <pre class="code-example"><code>&lt;header&gt;
+    &lt;h1&gt;My Accessible Website&lt;/h1&gt;
+&lt;/header&gt;
+
+&lt;nav aria-label="Main navigation"&gt;
+    &lt;a href="index.html"&gt;Home&lt;/a&gt;
+    &lt;a href="about.html"&gt;About&lt;/a&gt;
+&lt;/nav&gt;
+
+&lt;main&gt;
+    &lt;section&gt;
+        &lt;h2&gt;Welcome&lt;/h2&gt;
+        &lt;p&gt;Welcome to my website.&lt;/p&gt;
+    &lt;/section&gt;
+&lt;/main&gt;
+
+&lt;footer&gt;
+    &lt;p&gt;Website information&lt;/p&gt;
+&lt;/footer&gt;</code></pre>
+
+                    <p>
+                        <strong>Why it helps:</strong> Semantic elements
+                        provide useful landmarks and make it easier for
+                        assistive technology users to navigate a page.
+                    </p>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Color contrast -->
+        <section class="section">
+            <div class="container">
+
+                <div class="section-heading">
+                    <p class="eyebrow">02 / VISUAL DESIGN</p>
+                    <h2>Choose readable colors and typography.</h2>
+
+                    <p>
+                        Text should be easy to distinguish from its
+                        background. Avoid relying on color alone to
+                        communicate important information.
+                    </p>
+                </div>
+
+                <div class="card-grid">
+
+                    <article class="page-card">
+                        <h3>Color contrast</h3>
+                        <p>
+                            WCAG 2.2 AA generally requires a contrast
+                            ratio of at least 4.5:1 for normal text and
+                            3:1 for large text.
+                        </p>
+                    </article>
+
+                    <article class="page-card">
+                        <h3>Readable text</h3>
+                        <p>
+                            Choose clear fonts, comfortable text sizes,
+                            sufficient line spacing, and readable line lengths.
+                        </p>
+                    </article>
+
+                    <article class="page-card">
+                        <h3>Don't rely on color alone</h3>
+                        <p>
+                            Use text labels, icons, or patterns alongside
+                            color to communicate errors, warnings, and status.
+                        </p>
+                    </article>
+
+                </div>
+
+                <article class="page-card">
+                    <h3>Example: CSS for readable text</h3>
+
+                    <pre class="code-example"><code>body {
+    background-color: #f8f7f2;
+    color: #252923;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+a {
+    color: #405744;
+    text-decoration: underline;
+}</code></pre>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Keyboard navigation -->
+        <section class="section pages-section">
+            <div class="container">
+
+                <div class="section-heading">
+                    <p class="eyebrow">03 / NAVIGATION</p>
+                    <h2>Make the website keyboard accessible.</h2>
+
+                    <p>
+                        Not everyone uses a mouse. Some people navigate
+                        using a keyboard, switch device, or other
+                        assistive technology.
+                    </p>
+                </div>
+
+                <article class="page-card">
+                    <h3>Example: Visible keyboard focus</h3>
+
+                    <pre class="code-example"><code>a:focus-visible,
+button:focus-visible {
+    outline: 3px solid #405744;
+    outline-offset: 4px;
+}</code></pre>
+
+                    <p>
+                        <strong>Why it helps:</strong> A visible focus
+                        indicator shows keyboard users which link or
+                        button is currently selected.
+                    </p>
+                </article>
+
+                <div class="card-grid">
+
+                    <article class="page-card">
+                        <h3>Logical tab order</h3>
+                        <p>
+                            Make sure users can move through interactive
+                            elements in a sensible order.
+                        </p>
+                    </article>
+
+                    <article class="page-card">
+                        <h3>Skip links</h3>
+                        <p>
+                            Provide a way to skip repeated navigation
+                            and move directly to the main content.
+                        </p>
+                    </article>
+
+                    <article class="page-card">
+                        <h3>Clear navigation</h3>
+                        <p>
+                            Use consistent menus, descriptive link text,
+                            and meaningful page headings.
+                        </p>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Forms -->
+        <section class="section">
+            <div class="container">
+
+                <div class="section-heading">
+                    <p class="eyebrow">04 / FORMS AND INTERACTION</p>
+                    <h2>Make forms easy to understand.</h2>
+
+                    <p>
+                        Forms should clearly explain what information is
+                        needed and help users recover from mistakes.
+                    </p>
+                </div>
+
+                <article class="page-card">
+                    <h3>Example: An accessible form field</h3>
+
+                    <pre class="code-example"><code>&lt;form&gt;
+    &lt;label for="email"&gt;Email address&lt;/label&gt;
+
+    &lt;input
+        type="email"
+        id="email"
+        name="email"
+        autocomplete="email"
+        required
+    &gt;
+
+    &lt;button type="submit"&gt;
+        Subscribe
+    &lt;/button&gt;
+&lt;/form&gt;</code></pre>
+
+                    <p>
+                        <strong>Why it helps:</strong> The label is
+                        programmatically connected to the input, helping
+                        people understand what information belongs there.
+                    </p>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Images and media -->
+        <section class="section pages-section">
+            <div class="container">
+
+                <div class="section-heading">
+                    <p class="eyebrow">05 / IMAGES AND MEDIA</p>
+                    <h2>Provide alternatives for visual and audio content.</h2>
+
+                    <p>
+                        Important information should not be available
+                        through only one type of media.
+                    </p>
+                </div>
+
+                <div class="card-grid">
+
+                    <article class="page-card">
+                        <h3>Alternative text</h3>
+                        <p>
+                            Add meaningful alt text to informative images
+                            so screen reader users can understand their content.
+                        </p>
+                    </article>
+
+                    <article class="page-card">
+                        <h3>Video captions</h3>
+                        <p>
+                            Provide synchronized captions for spoken
+                            dialogue and meaningful sounds in videos.
+                        </p>
+                    </article>
+
+                    <article class="page-card">
+                        <h3>Audio transcripts</h3>
+                        <p>
+                            Offer text transcripts so people who cannot
+                            hear audio can access its information.
+                        </p>
+                    </article>
+
+                </div>
+
+                <article class="page-card">
+                    <h3>Example: An image with alternative text</h3>
+
+                    <pre class="code-example"><code>&lt;img
+    src="accessible-building.jpg"
+    alt="A wheelchair-accessible entrance with a ramp"
+&gt;</code></pre>
+
+                    <p>
+                        If an image is purely decorative, use an empty
+                        alt attribute: <code>alt=""</code>.
+                    </p>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Responsive design -->
+        <section class="section">
+            <div class="container">
+
+                <div class="section-heading">
+                    <p class="eyebrow">06 / RESPONSIVE DESIGN</p>
+                    <h2>Design for different screens and devices.</h2>
+
+                    <p>
+                        A website should remain usable on phones, tablets,
+                        laptops, and larger screens. Users should also be
+                        able to zoom and resize content.
+                    </p>
+                </div>
+
+                <article class="page-card">
+                    <h3>Example: A flexible CSS layout</h3>
+
+                    <pre class="code-example"><code>.card-grid {
+    display: grid;
+    grid-template-columns:
+        repeat(3, 1fr);
+    gap: 20px;
+}
+
+@media (max-width: 800px) {
+    .card-grid {
+        grid-template-columns: 1fr;
+    }
+}</code></pre>
+
+                    <p>
+                        <strong>Why it helps:</strong> The layout changes
+                        to a single column on smaller screens, making
+                        content easier to read and navigate.
+                    </p>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Reduced motion -->
+        <section class="section pages-section">
+            <div class="container">
+
+                <div class="section-heading">
+                    <p class="eyebrow">07 / MOTION AND ANIMATION</p>
+                    <h2>Respect user preferences.</h2>
+
+                    <p>
+                        Animations and movement can be distracting or
+                        uncomfortable for some people. Websites should
+                        respect operating-system preferences for reduced motion.
+                    </p>
+                </div>
+
+                <article class="page-card">
+                    <h3>Example: Reduced motion CSS</h3>
+
+                    <pre class="code-example"><code>@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+    }
+}</code></pre>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Testing -->
+        <section class="section">
+            <div class="container">
+
+                <div class="section-heading">
+                    <p class="eyebrow">08 / TESTING AND IMPROVEMENT</p>
+                    <h2>Test your website before publishing.</h2>
+
+                    <p>
+                        Accessibility testing helps identify barriers
+                        that may not be obvious during ordinary use.
+                        Automated tools are helpful, but manual testing
+                        is important too.
+                    </p>
+                </div>
+
+                <div class="card-grid">
+
+                    <article class="page-card">
+                        <h3>Keyboard testing</h3>
+                        <p>
+                            Use Tab, Shift + Tab, Enter, and Space to
+                            check whether interactive elements can be
+                            reached and operated.
+                        </p>
+                    </article>
+
+                    <article class="page-card">
+                        <h3>Screen reader testing</h3>
+                        <p>
+                            Test how page headings, links, images, and
+                            form controls are announced by assistive technology.
+                        </p>
+                    </article>
+
+                    <article class="page-card">
+                        <h3>Contrast testing</h3>
+                        <p>
+                            Use a contrast checker to verify that text
+                            and important interface elements are distinguishable.
+                        </p>
+                    </article>
+
+                </div>
+
+                <div class="resource-links">
+                    <h3>Useful accessibility resources</h3>
+
+                    <ul>
+                        <li>
+                            <a href="https://www.w3.org/WAI/">
+                                W3C Web Accessibility Initiative (WAI)
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://www.w3.org/WAI/standards-guidelines/wcag/">
+                                Web Content Accessibility Guidelines (WCAG)
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://wave.webaim.org/">
+                                WAVE Web Accessibility Evaluation Tool
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://webaim.org/resources/contrastchecker/">
+                                WebAIM Contrast Checker
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Conclusion -->
+        <section class="mission-section">
+            <div class="container narrow">
+
+                <p class="eyebrow">PUTTING IT ALL TOGETHER</p>
+
+                <h2>Small design choices can make a big difference.</h2>
+
+                <p>
+                    Accessible websites are created through thoughtful
+                    planning, inclusive design decisions, and continuous
+                    testing. By considering different users from the
+                    beginning, we can help build a web that works for everyone.
+                </p>
+
+                <a href="index.html" class="button button-light">
+                    Back to homepage
+                </a>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <div>
+                <p class="footer-logo">UNIVERSAL WEB</p>
+                <p>Designing a web that works for everyone.</p>
+            </div>
+
+            <p>&copy; 2026 Universal Web Project</p>
+        </div>
+    </footer>
+
+</body>
+</html>
